@@ -1,0 +1,1 @@
+{"name":"Local: test","url":"d:\\C++\\codetour\\test.cpp","tests":[{"id":1791438147596,"input":"4 2\n1 1 5 1","output":""},{"id":1791438168013,"input":"4 12 2\n5 6 7 8\n","output":""},{"id":1791438182917,"input":"3 100 1\n1 2 3\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\codetour\\test.cpp","group":"local","local":true}

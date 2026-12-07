@@ -1,0 +1,1 @@
+{"name":"Local: a","url":"d:\\C++\\a.py","tests":[{"id":1785662364460,"input":"2\n????(?","output":""},{"id":1785662470631,"input":"1\n((???(","output":""},{"id":1785662487279,"input":"2\n((???()???(?","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\a.py","group":"local","local":true}

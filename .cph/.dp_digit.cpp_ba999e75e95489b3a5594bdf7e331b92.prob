@@ -1,0 +1,1 @@
+{"name":"Local: dp_digit","url":"d:\\C++\\dp_digit.cpp","tests":[{"id":1790388855642,"input":"1\n394615704194979088 463324571512797169","output":"439853047"},{"id":1790389192625,"input":"0 0 ","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\dp_digit.cpp","group":"local","local":true}

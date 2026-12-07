@@ -1,0 +1,1 @@
+{"name":"Local: segment_tree","url":"d:\\C++\\segment_tree.cpp","tests":[{"id":1789214605270,"input":"3 3\n1 2 2\n2 3 1\n1 3 2\n","output":"0"},{"id":1789218867186,"input":"3 1\n1 2 2\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\segment_tree.cpp","group":"local","local":true}

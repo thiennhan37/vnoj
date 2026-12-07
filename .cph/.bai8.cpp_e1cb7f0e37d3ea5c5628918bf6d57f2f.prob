@@ -1,0 +1,1 @@
+{"name":"Local: bai8","url":"d:\\C++\\bai8.cpp","tests":[{"id":1789008104860,"input":"5 10\n? 1\n- 3\n? 3\n- 2\n? 1\n? 2\n- 4\n? 3\n- 5\n? 3\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\bai8.cpp","group":"local","local":true}

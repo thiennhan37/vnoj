@@ -1,0 +1,1 @@
+{"name":"Local: dp","url":"d:\\C++\\icpc\\dp.cpp","tests":[{"id":1789785588084,"input":"3\n1 3 2","output":""},{"id":1789786556975,"input":"5\n1 10 4 6 2","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\icpc\\dp.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: bai3","url":"d:\\C++\\codetour\\bai3.cpp","tests":[{"id":1791640705215,"input":"4\nabca","output":""},{"id":1796267966196,"input":"ababa\naba","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\codetour\\bai3.cpp","group":"local","local":true}

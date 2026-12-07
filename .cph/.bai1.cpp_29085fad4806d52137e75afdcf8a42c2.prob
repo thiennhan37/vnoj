@@ -1,0 +1,1 @@
+{"name":"Local: bai1","url":"d:\\C++\\bai1.cpp","tests":[{"id":1762482203971,"input":"3\n4\n5 7 2 5\n2\n4 1\n3\n4 4 4","output":"WLWWWWLWLW"},{"id":1765211199633,"input":"2\n1 1 2\n1 2 2","output":""},{"id":1785677398311,"input":"2\n4 3 3\n4 1 1 ","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\bai1.cpp","group":"local","local":true}

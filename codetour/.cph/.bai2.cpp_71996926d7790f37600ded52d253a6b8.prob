@@ -1,0 +1,1 @@
+{"name":"Local: bai2","url":"d:\\C++\\codetour\\bai2.cpp","tests":[{"id":1791467325960,"input":"1 1 -3\n0 4\n0 4","output":""},{"id":1793724675994,"input":"6\n","output":""},{"id":1793763092392,"input":"15\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\codetour\\bai2.cpp","group":"local","local":true}

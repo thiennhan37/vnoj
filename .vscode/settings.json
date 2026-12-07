@@ -1,0 +1,33 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "cmath": "cpp",
+        "deque": "cpp",
+        "string": "cpp",
+        "vector": "cpp",
+        "random": "cpp",
+        "chrono": "cpp",
+        "span": "cpp",
+        "type_traits": "cpp",
+        "any": "cpp",
+        "bitset": "cpp",
+        "compare": "cpp",
+        "coroutine": "cpp",
+        "expected": "cpp",
+        "limits": "cpp",
+        "memory": "cpp",
+        "optional": "cpp",
+        "ranges": "cpp",
+        "ratio": "cpp",
+        "functional": "cpp",
+        "utility": "cpp",
+        "variant": "cpp",
+        "set": "cpp",
+        "text_encoding": "cpp",
+        "thread": "cpp",
+        "format": "cpp",
+        "future": "cpp",
+        "istream": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
